@@ -1,0 +1,35 @@
+THE INDIAN ARTIFICIAL INTELLIGENCE REGULATION ACT, 2025
+NO. 1 OF 2025
+
+An Act to provide for the regulation of development, deployment, and use of artificial intelligence systems in India; to ensure ethical use, data privacy, and accountability; and for matters connected therewith or incidental thereto.
+
+BE it enacted by Parliament in the Seventy-sixth Year of the Republic of India as follows:—
+
+CHAPTER I
+PRELIMINARY
+
+1. Short title, extent and commencement.—(1) This Act may be called the Indian Artificial Intelligence Regulation Act, 2025.
+(2) It extends to the whole of India.
+(3) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.
+
+2. Definitions.—In this Act, unless the context otherwise requires,—
+(a) "Artificial Intelligence System" or "AI System" means a machine-based system that can, for a given set of human-defined objectives, make predictions, recommendations, or decisions influencing real or virtual environments;
+(b) "High-Risk AI System" means an AI system used in critical infrastructure, healthcare, education, law enforcement, or employment, where the output poses a significant risk to fundamental rights or safety;
+(c) "Provider" means a natural or legal person, public authority, agency or other body that develops an AI system or that has an AI system developed with a view to placing it on the market or putting it into service under its own name or trademark.
+
+CHAPTER II
+OBLIGATIONS OF PROVIDERS
+
+3. Transparency and Disclosure.—(1) Every Provider of an AI System interacting with natural persons shall ensure that such persons are informed that they are interacting with an AI System.
+(2) Providers of High-Risk AI Systems must maintain detailed technical documentation and record-keeping logs for a period of not less than five years.
+
+4. Data Governance.—(1) Training data for High-Risk AI Systems shall be subject to appropriate data governance and management practices.
+(2) Providers must ensure that datasets are relevant, representative, free of errors and complete.
+
+CHAPTER III
+PENALTIES AND ADJUDICATION
+
+5. Penalty for Non-Compliance.—(1) Whoever contravenes any provision of this Act or the rules made thereunder shall be liable to a penalty which may extend to five crore rupees or four per cent of the total worldwide turnover of the preceding financial year, whichever is higher.
+(2) In case of critical violations involving High-Risk AI Systems leading to loss of life or serious injury, the penalty may include imprisonment for a term which may extend to three years.
+
+6. AI Regulatory Authority.—(1) The Central Government shall, by notification, establish an Authority to be known as the "AI Regulatory Authority of India" to exercise the powers conferred on, and to perform the functions assigned to it under this Act.
